@@ -14,8 +14,8 @@
 ## Проверка контрольной суммы (PowerShell)
 
 ```powershell
-$zip = '.\1C-Dev-Engine-Corporate-FULL-OFFLINE-20261222-post17.zip'
-$sha = '.\1C-Dev-Engine-Corporate-FULL-OFFLINE-20261222-post17.zip.sha256'
+$zip = '.\1C-Dev-Engine-Corporate-FULL-OFFLINE-20261222-post18.zip'
+$sha = '.\1C-Dev-Engine-Corporate-FULL-OFFLINE-20261222-post18.zip.sha256'
 $expected = ((Get-Content -LiteralPath $sha -Raw).Trim() -split '\s+')[0].ToLowerInvariant()
 $actual = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant()
 if ($actual -eq $expected) { 'SHA-256 OK' } else { throw "SHA-256 MISMATCH: $actual != $expected" }
