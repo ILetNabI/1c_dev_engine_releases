@@ -1,4 +1,4 @@
-# 1C Dev Engine — Corporate Releases
+﻿# 1C Dev Engine — Corporate Releases
 
 Публичный репозиторий релизов офлайн-поставки **1C Dev Engine Corporate FULL-OFFLINE**.
 Исходный код разработки находится в отдельном приватном репозитории.
@@ -14,8 +14,8 @@
 ## Проверка контрольной суммы (PowerShell)
 
 ```powershell
-$zip = '.\1C-Dev-Engine-Corporate-FULL-OFFLINE-20261223-post19.zip'
-$sha = '.\1C-Dev-Engine-Corporate-FULL-OFFLINE-20261223-post19.zip.sha256'
+$zip = '.\1C-Dev-Engine-Corporate-FULL-OFFLINE-20261223-post20.zip'
+$sha = '.\1C-Dev-Engine-Corporate-FULL-OFFLINE-20261223-post20.zip.sha256'
 $expected = ((Get-Content -LiteralPath $sha -Raw).Trim() -split '\s+')[0].ToLowerInvariant()
 $actual = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant()
 if ($actual -eq $expected) { 'SHA-256 OK' } else { throw "SHA-256 MISMATCH: $actual != $expected" }
